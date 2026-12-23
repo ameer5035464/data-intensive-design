@@ -1,0 +1,12 @@
+{
+  "name": "data-intensive-design-marketplace",
+  "owner": { "name": "Ameer-Elnagdi" },
+  "metadata": { "description": "A skill for designing, building and reviewing reliable data systems" },
+  "plugins": [
+    {
+      "name": "data-intensive-design",
+      "source": "./plugins/data-intensive-design",
+      "description": "Design, build and review software for reliability, scalability and maintainability"
+    }
+  ]
+}
